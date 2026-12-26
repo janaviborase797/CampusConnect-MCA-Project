@@ -48,8 +48,8 @@ def init_db():
                 "INSERT INTO students(name,email,course,percentage,skills) VALUES(?,?,?,?,?)",
                 [
                     ("Aarav Patil", "aarav@example.com", "MCA", 82, "Python, SQL, HTML, CSS"),
-                    ("Priya Sharma", "priya@example.com", "MCA", 91, "Python, Java, SQL, Flask"),
-                    ("Rohan Deshmukh", "rohan@example.com", "MCA", 68, "C, C++, HTML")
+                    ("Priya Sharma", "priya@example.com", "MCA", 91, "Python, Java, SQL, ML"),
+                    ("Mohal Deshmukh", "mohan@example.com", "MCA", 68, "C, C++, HTML")
                 ]
             )
         if db.execute("SELECT COUNT(*) FROM jobs").fetchone()[0] == 0:
